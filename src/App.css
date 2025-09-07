@@ -13,19 +13,48 @@
   }
 }
 
+
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+  position: sticky;
+  top:0;
+  background-color:bisque;
+  height: min-content;
+  display : flex;
+  flex-direction: row;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   font-size: calc(10px + 2vmin);
-  color: white;
+  border-bottom: 2px solid rgb(218, 11, 11);
+  padding: 16px 30px;
+    
+    h1 {
+    color: brown;
+    font-family:'Courier New', Courier, monospace;
+    
+    }
+
+  /* background-color: #282c34;
+  height: min-content;
+  max-height: 20vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  font-size: calc(10px + 2vmin);
+  /* color: white; */
+  /*border-bottom: 1px solid grey;
+  padding: 16px; */
 }
 
-.App-link {
-  color: #61dafb;
+
+/* .Navbar {
+  display: flex;
+  justify-content: space-between;
+} */
+
+
+.App-body {
+  height: 1800px;
 }
 
 @keyframes App-logo-spin {
